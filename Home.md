@@ -33,21 +33,27 @@ As a normal user, I want to be able to post projects as well as occasionally don
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* 6 screens: home screen (with different groups and search by location) + diff tabs ||| submit page ||| group specific pages (with search for project function) ||| specific project pages ||| profile posts ||| profile profile
+
 
 #### External services
-* [list which APIs or external services will your app use?]
+* Firebase, Google maps, Paypal (add onto later!)
+
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * 2 views (for the posts / profile split)
+
+
 * View Controllers
-  * [list all view controllers you will need]
+  * 2 view controllers + 4 for the other pages
+
 * Other Classes
-  * [list any other classes you will need]
+  * cells (for the groups) ||| cells (posts) ||| search bar ||| Posts: Label, Text field (if author), Buttons (for donations/volunteers) ||| buttons (for the tabs at the bottom) ||| Profile: textfield (about me), textfield (contact info)
+
 
 #### Data models
-* [list all Parse data models your app will need]
+*
 
 [Back to top ^](#)
 
@@ -57,14 +63,15 @@ As a normal user, I want to be able to post projects as well as occasionally don
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Day 1
-_planing your app_
-* [goals for the week]
+_finish the Profile function_
+* Try to use the Swipe View Controller to design the entire Profile page with My Posts and Personal Information, as well as set up the Tab Bar for the rest of the tabs
 
 #### Day 2
-_finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+_finish the Home function_
+* Have a page with the neighborhood groups the user is subscribed to, a page with the projects listed from new to old in that specific neighborhood group, as well as a in-depth description of a project after user clicks on one.
 
 #### Day 3
-* [goals for the week]
+_finish the Submit function_
+* Set up a page that allows users to submit their own projects and have them appear in neighborhoods of their choice.
 
 [Back to top ^](#)
