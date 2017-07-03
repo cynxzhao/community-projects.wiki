@@ -64,14 +64,17 @@ As a normal user, I want to be able to post projects as well as occasionally don
 
 #### Day 1
 _finish the Profile function_
-* Try to use the Swipe View Controller to design the entire Profile page with My Posts and Personal Information, as well as set up the Tab Bar for the rest of the tabs
+* MORNING: Set up basic layout of app, use SwipeViewController, & finish Personal Information page
+* AFTERNOON: Set up My Posts page
 
 #### Day 2
 _finish the Home function_
-* Have a page with the neighborhood groups the user is subscribed to, a page with the projects listed from new to old in that specific neighborhood group, as well as a in-depth description of a project after user clicks on one.
+* MORNING: Set up Home function default page: a page with the neighborhood groups the user is subscribed to
+* AFTERNOON: Set up the page with the projects listed from new to old in that specific neighborhood group, as well as an in-depth description of a project after user clicks on one
 
 #### Day 3
 _finish the Submit function_
-* Set up a page that allows users to submit their own projects and have them appear in neighborhoods of their choice.
+* MORNING: Set up a page that allows users to submit their own projects and have them appear in neighborhoods of their choice
+* AFTERNOON: Polish up the app, fix any problems, etc
 
 [Back to top ^](#)
